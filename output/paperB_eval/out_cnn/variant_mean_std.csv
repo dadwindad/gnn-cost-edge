@@ -1,0 +1,2 @@
+variant,n_seeds,P_f1_mean,P_f1_sd,S_f1_mean,S_f1_sd,macro_mean,macro_sd,P_mae_mean,S_mae_mean,tr_median,epochs_mean,n_hit_cap
+hvg,1,0.982695116334976,,0.9580366561110133,,0.9703658862229947,,3.6489372625526233,6.3242673413451405,0.4,66.0,0

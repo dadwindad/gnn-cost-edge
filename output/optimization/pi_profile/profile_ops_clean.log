@@ -1,0 +1,49 @@
+STAGE:2026-12-15 20:12:45 4000:4000 ActivityProfilerController.cpp:314] Completed Stage: Warm Up
+STAGE:2026-12-15 20:12:45 4000:4000 ActivityProfilerController.cpp:320] Completed Stage: Collection
+STAGE:2026-12-15 20:12:45 4000:4000 ActivityProfilerController.cpp:324] Completed Stage: Post Processing
+== gatv2_fp32: unprofiled 297.0 ms, sum of self CPU 258.4 ms
+   aten::index_select                    54.05 ms  x15.0
+   aten::mul                             41.17 ms  x6.0
+   aten::addmm                           37.44 ms  x12.0
+   aten::add                             34.98 ms  x12.0
+   aten::leaky_relu                      20.56 ms  x3.0
+   aten::scatter_add_                    18.68 ms  x8.0
+   aten::sum                              8.20 ms  x3.0
+   aten::native_layer_norm                5.39 ms  x4.0
+   aten::clamp_min                        5.22 ms  x7.0
+   aten::copy_                            5.15 ms  x18.0
+   aten::scatter_                         4.00 ms  x4.0
+   aten::cat                              3.80 ms  x5.0
+STAGE:2026-12-15 20:12:58 4000:4000 ActivityProfilerController.cpp:314] Completed Stage: Warm Up
+STAGE:2026-12-15 20:12:58 4000:4000 ActivityProfilerController.cpp:320] Completed Stage: Collection
+STAGE:2026-12-15 20:12:58 4000:4000 ActivityProfilerController.cpp:324] Completed Stage: Post Processing
+== gatv2_int8: unprofiled 325.5 ms, sum of self CPU 284.2 ms
+   aten::index_select                    56.56 ms  x15.0
+   aten::mul                             41.48 ms  x6.0
+   quantized::linear_dynamic             35.74 ms  x6.0
+   aten::add                             35.38 ms  x12.0
+   aten::addmm                           23.96 ms  x6.0
+   aten::leaky_relu                      20.72 ms  x3.0
+   aten::scatter_add_                    18.59 ms  x8.0
+   aten::sum                              8.10 ms  x3.0
+   aten::clamp_min                        5.47 ms  x7.0
+   aten::native_layer_norm                5.14 ms  x4.0
+   aten::scatter_                         3.94 ms  x4.0
+   aten::cat                              3.79 ms  x5.0
+STAGE:2026-12-15 20:13:05 4000:4000 ActivityProfilerController.cpp:314] Completed Stage: Warm Up
+STAGE:2026-12-15 20:13:05 4000:4000 ActivityProfilerController.cpp:320] Completed Stage: Collection
+STAGE:2026-12-15 20:13:05 4000:4000 ActivityProfilerController.cpp:324] Completed Stage: Post Processing
+== cnn_fp32: unprofiled 155.9 ms, sum of self CPU 142.0 ms
+   aten::mkldnn_convolution             115.60 ms  x8.0
+   aten::copy_                            7.46 ms  x10.0
+   aten::add                              5.70 ms  x6.0
+   aten::clamp_min                        4.61 ms  x8.0
+   aten::native_group_norm                4.50 ms  x7.0
+   aten::_slow_conv2d_forward             0.90 ms  x1.0
+   aten::empty                            0.79 ms  x49.0
+   aten::_convolution                     0.56 ms  x9.0
+   aten::convolution                      0.22 ms  x9.0
+   aten::group_norm                       0.21 ms  x7.0
+   aten::as_strided                       0.17 ms  x29.0
+   aten::as_strided_                      0.16 ms  x8.0
+saved

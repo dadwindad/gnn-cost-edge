@@ -1,0 +1,580 @@
+{
+ "edges_directed": 23966,
+ "threads": 4,
+ "torch": "2.3.0",
+ "runs": 30,
+ "profiled_passes": 2,
+ "gatv2_fp32": {
+  "wall_ms_unprofiled": 296.9696284002566,
+  "self_ms_sum": 258.363,
+  "ops": [
+   {
+    "op": "aten::index_select",
+    "self_ms": 54.0535,
+    "calls": 15.0
+   },
+   {
+    "op": "aten::mul",
+    "self_ms": 41.172,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::addmm",
+    "self_ms": 37.443,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::add",
+    "self_ms": 34.98,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::leaky_relu",
+    "self_ms": 20.5635,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::scatter_add_",
+    "self_ms": 18.6835,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::sum",
+    "self_ms": 8.195,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::native_layer_norm",
+    "self_ms": 5.392,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::clamp_min",
+    "self_ms": 5.221,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::copy_",
+    "self_ms": 5.1495,
+    "calls": 18.0
+   },
+   {
+    "op": "aten::scatter_",
+    "self_ms": 3.9965,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::cat",
+    "self_ms": 3.796,
+    "calls": 5.0
+   },
+   {
+    "op": "aten::scatter_reduce_",
+    "self_ms": 3.1285,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::fill_",
+    "self_ms": 2.196,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::index",
+    "self_ms": 2.096,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::exp",
+    "self_ms": 2.0205,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::div",
+    "self_ms": 1.5795,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::sub",
+    "self_ms": 1.482,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::view",
+    "self_ms": 0.7985,
+    "calls": 36.0
+   },
+   {
+    "op": "aten::ne",
+    "self_ms": 0.6995,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::select",
+    "self_ms": 0.6615,
+    "calls": 51.0
+   },
+   {
+    "op": "aten::nonzero",
+    "self_ms": 0.6565,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::as_strided",
+    "self_ms": 0.646,
+    "calls": 119.0
+   },
+   {
+    "op": "aten::empty",
+    "self_ms": 0.6165,
+    "calls": 51.0
+   },
+   {
+    "op": "aten::expand",
+    "self_ms": 0.3325,
+    "calls": 30.0
+   },
+   {
+    "op": "aten::arange",
+    "self_ms": 0.2745,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::linear",
+    "self_ms": 0.261,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::t",
+    "self_ms": 0.2525,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::zero_",
+    "self_ms": 0.2115,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::new_zeros",
+    "self_ms": 0.177,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::slice",
+    "self_ms": 0.1715,
+    "calls": 10.0
+   },
+   {
+    "op": "aten::relu",
+    "self_ms": 0.1505,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::repeat",
+    "self_ms": 0.1405,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::transpose",
+    "self_ms": 0.1375,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::narrow",
+    "self_ms": 0.1115,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::max",
+    "self_ms": 0.094,
+    "calls": 2.0
+   },
+   {
+    "op": "aten::new_empty",
+    "self_ms": 0.092,
+    "calls": 13.0
+   },
+   {
+    "op": "aten::unsqueeze",
+    "self_ms": 0.089,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::expand_as",
+    "self_ms": 0.0875,
+    "calls": 15.0
+   },
+   {
+    "op": "aten::layer_norm",
+    "self_ms": 0.079,
+    "calls": 4.0
+   }
+  ]
+ },
+ "gatv2_int8": {
+  "wall_ms_unprofiled": 325.48570179957704,
+  "self_ms_sum": 284.164,
+  "ops": [
+   {
+    "op": "aten::index_select",
+    "self_ms": 56.561,
+    "calls": 15.0
+   },
+   {
+    "op": "aten::mul",
+    "self_ms": 41.4785,
+    "calls": 6.0
+   },
+   {
+    "op": "quantized::linear_dynamic",
+    "self_ms": 35.7405,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::add",
+    "self_ms": 35.375,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::addmm",
+    "self_ms": 23.959,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::leaky_relu",
+    "self_ms": 20.719,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::scatter_add_",
+    "self_ms": 18.5915,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::sum",
+    "self_ms": 8.096,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::clamp_min",
+    "self_ms": 5.469,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::native_layer_norm",
+    "self_ms": 5.136,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::scatter_",
+    "self_ms": 3.937,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::cat",
+    "self_ms": 3.788,
+    "calls": 5.0
+   },
+   {
+    "op": "aten::copy_",
+    "self_ms": 3.404,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::scatter_reduce_",
+    "self_ms": 3.13,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::fill_",
+    "self_ms": 2.228,
+    "calls": 21.0
+   },
+   {
+    "op": "aten::aminmax",
+    "self_ms": 2.215,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::index",
+    "self_ms": 2.1745,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::exp",
+    "self_ms": 2.0415,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::div",
+    "self_ms": 1.6205,
+    "calls": 4.0
+   },
+   {
+    "op": "aten::sub",
+    "self_ms": 1.46,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::view",
+    "self_ms": 0.833,
+    "calls": 36.0
+   },
+   {
+    "op": "aten::ne",
+    "self_ms": 0.742,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::empty",
+    "self_ms": 0.7145,
+    "calls": 57.0
+   },
+   {
+    "op": "aten::nonzero",
+    "self_ms": 0.6845,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::select",
+    "self_ms": 0.6515,
+    "calls": 51.0
+   },
+   {
+    "op": "aten::as_strided",
+    "self_ms": 0.563,
+    "calls": 107.0
+   },
+   {
+    "op": "aten::expand",
+    "self_ms": 0.292,
+    "calls": 24.0
+   },
+   {
+    "op": "aten::arange",
+    "self_ms": 0.267,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::zero_",
+    "self_ms": 0.2335,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::new_zeros",
+    "self_ms": 0.175,
+    "calls": 12.0
+   },
+   {
+    "op": "aten::slice",
+    "self_ms": 0.1715,
+    "calls": 10.0
+   },
+   {
+    "op": "aten::relu",
+    "self_ms": 0.143,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::repeat",
+    "self_ms": 0.14,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::linear",
+    "self_ms": 0.134,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::t",
+    "self_ms": 0.1125,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::narrow",
+    "self_ms": 0.1075,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::max",
+    "self_ms": 0.0985,
+    "calls": 2.0
+   },
+   {
+    "op": "aten::new_empty",
+    "self_ms": 0.0925,
+    "calls": 13.0
+   },
+   {
+    "op": "aten::expand_as",
+    "self_ms": 0.0875,
+    "calls": 15.0
+   },
+   {
+    "op": "aten::unsqueeze",
+    "self_ms": 0.087,
+    "calls": 3.0
+   }
+  ]
+ },
+ "cnn_fp32": {
+  "wall_ms_unprofiled": 155.94309499986898,
+  "self_ms_sum": 141.997,
+  "ops": [
+   {
+    "op": "aten::mkldnn_convolution",
+    "self_ms": 115.602,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::copy_",
+    "self_ms": 7.457,
+    "calls": 10.0
+   },
+   {
+    "op": "aten::add",
+    "self_ms": 5.703,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::clamp_min",
+    "self_ms": 4.613,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::native_group_norm",
+    "self_ms": 4.5045,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::_slow_conv2d_forward",
+    "self_ms": 0.904,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::empty",
+    "self_ms": 0.789,
+    "calls": 49.0
+   },
+   {
+    "op": "aten::_convolution",
+    "self_ms": 0.56,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::convolution",
+    "self_ms": 0.223,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::group_norm",
+    "self_ms": 0.21,
+    "calls": 7.0
+   },
+   {
+    "op": "aten::as_strided",
+    "self_ms": 0.1745,
+    "calls": 29.0
+   },
+   {
+    "op": "aten::as_strided_",
+    "self_ms": 0.162,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::relu",
+    "self_ms": 0.1575,
+    "calls": 8.0
+   },
+   {
+    "op": "aten::clone",
+    "self_ms": 0.1525,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::conv1d",
+    "self_ms": 0.1295,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::squeeze",
+    "self_ms": 0.118,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::contiguous",
+    "self_ms": 0.1085,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::unsqueeze",
+    "self_ms": 0.098,
+    "calls": 18.0
+   },
+   {
+    "op": "aten::empty_like",
+    "self_ms": 0.0895,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::max",
+    "self_ms": 0.044,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::resize_",
+    "self_ms": 0.0385,
+    "calls": 9.0
+   },
+   {
+    "op": "aten::permute",
+    "self_ms": 0.037,
+    "calls": 2.0
+   },
+   {
+    "op": "aten::dropout",
+    "self_ms": 0.0355,
+    "calls": 6.0
+   },
+   {
+    "op": "aten::reshape",
+    "self_ms": 0.025,
+    "calls": 2.0
+   },
+   {
+    "op": "aten::view",
+    "self_ms": 0.021,
+    "calls": 3.0
+   },
+   {
+    "op": "aten::_reshape_alias",
+    "self_ms": 0.015,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::thnn_conv2d",
+    "self_ms": 0.0125,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::item",
+    "self_ms": 0.006,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::fill_",
+    "self_ms": 0.003,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::_local_scalar_dense",
+    "self_ms": 0.003,
+    "calls": 1.0
+   },
+   {
+    "op": "aten::_nnpack_available",
+    "self_ms": 0.001,
+    "calls": 1.0
+   }
+  ]
+ }
+}

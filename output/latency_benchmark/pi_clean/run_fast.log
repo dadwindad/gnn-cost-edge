@@ -1,0 +1,39 @@
+== start throttled=0x0 temp=43.3'C load=0.00 18:09:36
+fast hvg check ok
+=== CG-GAT Model ===
+  Original:  size=202.4 KB, latency=233.88 ms
+  Quantized: size=139.9 KB, latency=257.30 ms
+  Size reduction: 1.45x
+  Speedup: 0.91x
+
+=== CNN Model ===
+  Original:  size=198.2 KB, latency=145.84 ms
+  Quantized: size=198.2 KB, latency=146.04 ms
+  Size reduction: 1.00x
+  Speedup: 1.00x
+
+Results saved to output/optimization/quantize_results.json
+== quant-done throttled=0x0 temp=56.0'C load=3.27 18:11:36
+=== Loading CG-GAT ===
+
+=== Strategy: random ===
+  keep=100%: 23960 edges, latency=258.03 ms
+  keep=75%: 17970 edges, latency=215.28 ms
+  keep=50%: 11980 edges, latency=188.23 ms
+  keep=25%: 5990 edges, latency=156.06 ms
+
+=== Strategy: keep_short ===
+  keep=100%: 23960 edges, latency=257.49 ms
+  keep=75%: 17970 edges, latency=213.97 ms
+  keep=50%: 11980 edges, latency=192.13 ms
+  keep=25%: 5990 edges, latency=153.17 ms
+
+=== Strategy: keep_long ===
+  keep=100%: 23960 edges, latency=256.72 ms
+  keep=75%: 17970 edges, latency=213.76 ms
+  keep=50%: 11980 edges, latency=188.00 ms
+  keep=25%: 5990 edges, latency=154.13 ms
+
+Results saved to output/optimization/edge_budget_results.json
+== edge-done throttled=0x0 temp=60.3'C load=3.75 18:16:43
+ALLDONE

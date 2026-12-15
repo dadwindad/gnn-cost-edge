@@ -1,0 +1,16 @@
+{
+ "hvg": {
+  "n_edges": 11868.985,
+  "mean_degree": 3.9563283333333334,
+  "max_degree": 17.725,
+  "density": 0.0006594979718842029,
+  "mean_edge_len": 9.461890429454199,
+  "median_edge_len": 1.0,
+  "p95_edge_len": 30.88149999999999,
+  "max_edge_len": 1651.66,
+  "isolated_nodes": 0.0,
+  "n_components": 1.0,
+  "n_components_nonisolated": 1.0,
+  "largest_cc_frac": 1.0
+ }
+}

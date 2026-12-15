@@ -1,0 +1,52 @@
+== start throttled=0x0 temp=39.9'C load=0.24 17:34:44
+cghvgnet          260.7 +/-   5.2 ms   peak RSS  400.3 MB (loaded 245.4)
+cg_dilated        245.9 +/-   2.0 ms   peak RSS  299.3 MB (loaded 195.6)
+cnn1d             172.7 +/-   4.2 ms   peak RSS  242.2 MB (loaded 195.3)
+phasenet           75.4 +/-   3.4 ms   peak RSS  342.3 MB (loaded 311.4)
+eqtransformer     167.9 +/-   4.0 ms   peak RSS  348.1 MB (loaded 314.8)
+saved ./output/latency_benchmark/pi_rss.json throttled: 0x0 0x0
+== synthetic-done throttled=0x0 temp=48.7'C load=2.16 17:36:26
+cghvgnet          253.2 +/-  13.1 ms   peak RSS  470.9 MB (loaded 281.8)
+cg_dilated        246.6 +/-   1.6 ms   peak RSS  341.1 MB (loaded 258.6)
+cnn1d             161.2 +/-   7.3 ms   peak RSS  275.6 MB (loaded 258.5)
+phasenet           75.9 +/-   3.7 ms   peak RSS  377.5 MB (loaded 346.1)
+eqtransformer     167.5 +/-  10.9 ms   peak RSS  382.6 MB (loaded 349.0)
+saved ./output/latency_benchmark/pi_replay.json throttled: 0x0 0x0
+== replay-done throttled=0x0 temp=54.0'C load=3.96 17:44:43
+=== CG-GAT Model ===
+  Original:  size=202.4 KB, latency=241.17 ms
+  Quantized: size=139.9 KB, latency=254.55 ms
+  Size reduction: 1.45x
+  Speedup: 0.95x
+
+=== CNN Model ===
+  Original:  size=198.2 KB, latency=151.40 ms
+  Quantized: size=198.2 KB, latency=151.30 ms
+  Size reduction: 1.00x
+  Speedup: 1.00x
+
+Results saved to output/optimization/quantize_results.json
+== quant-done throttled=0x0 temp=54.0'C load=3.89 17:46:34
+=== Loading CG-GAT ===
+
+=== Strategy: random ===
+  keep=100%: 23970 edges, latency=262.03 ms
+  keep=75%: 17978 edges, latency=216.54 ms
+  keep=50%: 11984 edges, latency=186.19 ms
+  keep=25%: 5992 edges, latency=155.10 ms
+
+=== Strategy: keep_short ===
+  keep=100%: 23970 edges, latency=260.26 ms
+  keep=75%: 17978 edges, latency=214.60 ms
+  keep=50%: 11984 edges, latency=189.33 ms
+  keep=25%: 5992 edges, latency=152.73 ms
+
+=== Strategy: keep_long ===
+  keep=100%: 23970 edges, latency=263.64 ms
+  keep=75%: 17978 edges, latency=215.40 ms
+  keep=50%: 11984 edges, latency=186.36 ms
+  keep=25%: 5992 edges, latency=153.32 ms
+
+Results saved to output/optimization/edge_budget_results.json
+== edge-done throttled=0x0 temp=53.5'C load=4.00 17:51:40
+ALLDONE

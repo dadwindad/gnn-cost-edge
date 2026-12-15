@@ -1,0 +1,22 @@
+949 perf_run.py
+=== gatv2
+    70,553,851,570      cycles:u                                                              
+    63,013,363,723      instructions:u                   #    0.89  insn per cycle            
+    23,909,161,989      L1-dcache-loads:u                                                     
+       285,314,070      L1-dcache-load-misses:u          #    1.19% of all L1-dcache accesses 
+       182,963,598      branch-misses:u                                                       
+      25.860937774 seconds time elapsed
+=== int8
+    77,920,917,091      cycles:u                                                              
+    72,389,851,949      instructions:u                   #    0.93  insn per cycle            
+    27,854,121,699      L1-dcache-loads:u                                                     
+       333,586,713      L1-dcache-load-misses:u          #    1.20% of all L1-dcache accesses 
+       187,031,682      branch-misses:u                                                       
+      27.151623457 seconds time elapsed
+=== cnn
+    55,782,201,442      cycles:u                                                              
+    62,250,656,490      instructions:u                   #    1.12  insn per cycle            
+    21,234,178,050      L1-dcache-loads:u                                                     
+       312,170,624      L1-dcache-load-misses:u          #    1.47% of all L1-dcache accesses 
+       140,407,781      branch-misses:u                                                       
+      19.867675929 seconds time elapsed

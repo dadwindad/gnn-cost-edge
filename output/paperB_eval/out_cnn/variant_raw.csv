@@ -1,0 +1,2 @@
+variant,seed,tr_from_val,epochs_run,best_epoch,best_val_loss,early_stopped,hit_epoch_cap,P_f1,P_precision,P_recall,P_mae,P_tp,P_fp,P_fn,S_f1,S_precision,S_recall,S_mae,S_tp,S_fp,S_fn,macro_f1
+hvg,456,0.4,66,56,0.0119,True,False,0.982695116334976,0.9841350040410426,0.98125944584284,3.6489372625526233,9739,157,186,0.9580366561110133,0.9603158534106495,0.9557682619637724,6.3242673413451405,9486,392,439,0.9703658862229947

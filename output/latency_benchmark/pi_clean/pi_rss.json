@@ -1,0 +1,63 @@
+{
+  "input": "synthetic",
+  "throttled_before": "0x0",
+  "platform": "Linux-6.12.93+rpt-rpi-v8-aarch64-with-glibc2.36",
+  "window_samples": 6000,
+  "weights": "stead",
+  "cghvgnet": {
+    "latency_ms_mean": 260.73152599999844,
+    "latency_ms_std": 5.197797269881555,
+    "latency_ms_p95": 262.3146403499959,
+    "latency_ms_max": 295.42138400000795,
+    "rss_loaded_mb": 245.4453125,
+    "rss_peak_mb": 400.328125,
+    "threads": 4,
+    "torch": "2.3.0",
+    "runs": 50
+  },
+  "cg_dilated": {
+    "latency_ms_mean": 245.89059179999597,
+    "latency_ms_std": 2.0313636490771088,
+    "latency_ms_p95": 249.05268254998987,
+    "latency_ms_max": 251.30834399999458,
+    "rss_loaded_mb": 195.58203125,
+    "rss_peak_mb": 299.33984375,
+    "threads": 4,
+    "torch": "2.3.0",
+    "runs": 50
+  },
+  "cnn1d": {
+    "latency_ms_mean": 172.71840453999516,
+    "latency_ms_std": 4.237744612801349,
+    "latency_ms_p95": 176.24058689999345,
+    "latency_ms_max": 178.10220299998036,
+    "rss_loaded_mb": 195.265625,
+    "rss_peak_mb": 242.15234375,
+    "threads": 4,
+    "torch": "2.3.0",
+    "runs": 50
+  },
+  "phasenet": {
+    "latency_ms_mean": 75.38906170000473,
+    "latency_ms_std": 3.3831833939728817,
+    "latency_ms_p95": 79.44719935001672,
+    "latency_ms_max": 79.63048099998105,
+    "rss_loaded_mb": 311.4140625,
+    "rss_peak_mb": 342.33203125,
+    "threads": 4,
+    "torch": "2.3.0",
+    "runs": 50
+  },
+  "eqtransformer": {
+    "latency_ms_mean": 167.87046889999826,
+    "latency_ms_std": 3.992546064327899,
+    "latency_ms_p95": 175.724340550002,
+    "latency_ms_max": 179.8713040000166,
+    "rss_loaded_mb": 314.75,
+    "rss_peak_mb": 348.0546875,
+    "threads": 4,
+    "torch": "2.3.0",
+    "runs": 50
+  },
+  "throttled_after": "0x0"
+}

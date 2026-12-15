@@ -1,0 +1,8 @@
+services before: active active active active 
+services after: inactive inactive active inactive   temp=62.3'C throttled=0x0
+[W qlinear_dynamic.cpp:247] Warning: Currently, qnnpack incorrectly ignores reduce_range when it is set to true; this may change in a future release. (function operator())
+fp32             262.3 ms  rounds [264.6, 255.7, 264.5, 264.3]  max|dP| 0.000 mean|dP| 0.0000
+int8_onednn      289.9 ms  rounds [289.8, 291.8, 288.6, 289.3]  max|dP| 0.122 mean|dP| 0.0015
+int8_qnnpack     297.6 ms  rounds [306.9, 296.7, 288.1, 298.5]  max|dP| 0.096 mean|dP| 0.0012
+saved
+finished
