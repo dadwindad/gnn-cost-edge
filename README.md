@@ -1,9 +1,9 @@
-# What does a graph neural network cost at inference?
+# The hidden inference cost of graph neural networks
 
 Companion code and measurement data for:
 
-> D. Vongpramate and J. Janruang, "What does a graph neural network cost at
-> inference? A controlled comparison on desktop and single-board hardware,"
+> D. Vongpramate and J. Janruang, "The hidden inference cost of graph neural
+> networks: graph construction, edge activations and the limits of quantization,"
 > submitted to *Neurocomputing*, 2026.
 
 ## Repository structure
