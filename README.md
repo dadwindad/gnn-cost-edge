@@ -1,9 +1,9 @@
-# What Does a Graph Neural Network Cost on an Embedded Processor?
+# What does a graph neural network cost at inference?
 
 Companion code and measurement data for:
 
-> D. Vongpramate and J. Janruang, "What Does a Graph Neural Network Cost on an
-> Embedded Processor? A Case Study of Visibility-Graph Seismic Phase Picking,"
+> D. Vongpramate and J. Janruang, "What does a graph neural network cost at
+> inference? A controlled comparison on desktop and single-board hardware,"
 > submitted to *Neurocomputing*, 2026.
 
 ## Repository structure
